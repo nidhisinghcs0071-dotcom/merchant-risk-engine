@@ -146,6 +146,9 @@ into a fast lookup. A view would not have helped: a view re-runs its query on ev
 13.5% every month, so it is a standing compliance risk rather than a one-off. Volume peaked on
 17 Jun 2024, the date the fraud engine's sample run flagged 40 merchants.
 
+![Risk flags page](dashboard_page2.png)
+
+**Page 2 (Risk flags):** the 17 Jun 2024 run flagged 40 merchants from 44 violations. 4 merchants broke two rules (evasion and PAN collision), and finance holds 6 payments (₹40,712.61) made by one card at 4 merchants.
 ---
 
 ## Running it
