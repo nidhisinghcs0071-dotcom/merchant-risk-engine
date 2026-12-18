@@ -128,7 +128,7 @@ into a fast lookup. A view would not have helped: a view re-runs its query on ev
 
 ## Power BI dashboard
 
-`BI_dashboard.pbix` is a one-page portfolio overview built on the same generated data
+`BI_dashboard.pbix` is a two-page dashboard built on the same generated data
 (2 Apr – 30 Jun 2024), for a risk or operations manager.
 
 ![Merchant portfolio dashboard](dashboard_page1.png)
