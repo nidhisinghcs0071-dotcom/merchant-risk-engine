@@ -1,0 +1,8 @@
+_answer_key*.csv
+.ipynb_checkpoints/
+.env
+__pycache__/
+data/
+reports/*
+!reports/fraud_report_2024-06-17.xlsx
+.DS_Store
